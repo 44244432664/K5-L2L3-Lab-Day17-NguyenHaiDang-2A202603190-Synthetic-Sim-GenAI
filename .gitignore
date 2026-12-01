@@ -1,15 +1,72 @@
-.venv/
-__pycache__/
-.pytest_cache/
-.ipynb_checkpoints/
-*.py[cod]
-.DS_Store
-.env
-.env.*
+# Day 17: only the lab files and submission outputs below may be newly added.
+# README.md requires the two reports, AI images, and ai_images/boxes.xml.
+# Existing tracked course files stay tracked, including data/class_pack/ and
+# labels_carla/. New files under those supplied-data directories are ignored.
+/*
+
+# Repository instructions and configuration.
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/GUIDE.md
+!/SCENARIO.md
+!/CHECKLIST.md
+!/requirements.txt
+
+# Required reports; extra drafts, screenshots, and exports stay local.
+!/report/
+/report/*
+!/report/carla_review.md
+!/report/ai_images.md
+
+# Final AI images: guide group names and the annotation XML.
+!/ai_images/
+/ai_images/*
+!/ai_images/.gitkeep
+!/ai_images/g[1-5]_[0-9][0-9].png
+!/ai_images/boxes.xml
+
+# Supplied labeling entry point and its dependencies.
+!/scripts/
+/scripts/*
+!/scripts/label_ai.py
+!/simkit/
+/simkit/*
+!/simkit/__init__.py
+!/simkit/cvat.py
+!/simkit/editor.html
+!/simkit/io.py
+!/simkit/labels.py
+
+# Local environment, helper scripts, previews, and caches.
+/.venv/
+/personal/
 /out/
 /wheelhouse/
 /data/fixture/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.py[cod]
+
+# Local credentials, temporary files, and OS metadata.
+.env
+.env.*
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Download bundles and model weights are not submission artifacts.
 *.zip
+*.7z
+*.rar
 *.pt
 *.pth
 *.ckpt
